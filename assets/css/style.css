@@ -2,13 +2,19 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    text-decoration: none;
 }
 
 body{
+    display: flex;
     background-color: black;
     color: white;
     font-family: 'Poppins', sans-serif;
     text-align: center;
+    margin: 0;
+    min-height: 100vh;
+    flex-direction: column;
+    align-items: center;   
 }
 
 .drawer {
@@ -27,4 +33,23 @@ aside{
     border-right: 4px solid white;
     padding: 24px 14px;
     text-align: left;
+}
+
+aside a:hover{
+    background-color: white;
+    color: black;
+    transition: .5s;
+    border-radius: 6px;
+}
+
+aside h2{
+    margin: 0 0 12px;
+}
+
+aside a {
+    display: block;
+    margin-top: 6px;
+    padding: 6px 8px;
+    color: white;
+    transition: .5s;
 }
