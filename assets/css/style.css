@@ -14,3 +14,17 @@ body{
 .drawer {
     display: none;
 }
+
+aside{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 150px;
+    height: 100vh;
+    background: #ffffff13;
+    color: rgb(168, 55, 168);
+    border-radius: 2px;
+    border-right: 4px solid white;
+    padding: 24px 14px;
+    text-align: left;
+}
