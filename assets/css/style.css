@@ -78,3 +78,45 @@ aside a {
     color: white;
     transition: .5s;
 }
+.notebook{
+    position: relative;
+    width: 190px;
+    height: 225px;
+    margin: 0 auto;
+    padding: 35px 20px 20px 28px;
+    background-color: #fff0c2;
+    padding: 34px 16px 20px 22px;
+    transform: rotate(-3deg);
+}
+
+.notebook:hover{
+    transform: rotate(-1deg) translate(-7px);
+}
+
+.notebook::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 12px;
+    width: 5px;
+    height: 100%;
+    background-color: #9b8051;
+    box-shadow: 2px 0 4px #0003;
+}
+
+.notebook h2 {
+    font-family: sans-serif;
+    margin: 0 0 12px;
+    font-size: 23px;
+    margin-bottom: 1px solid white;
+    line-height: 22px;
+    color: black;
+    border-left: 6px solid white;
+}
+
+.notebook p {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 20px;
+    line-height: 1.8;
+    color: black;
+}
